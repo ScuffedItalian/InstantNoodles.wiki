@@ -99,6 +99,32 @@ new PlayerTrack()
    .push(); //OMG THIS IS VITAL
 ```
 
+## Environment Stuff
+* Environment, YAY
+
+### Environment Editing
+this uses a class named ChromaEnv
+Example:
+```js
+new ChromaEnv()
+   .id("Environment") //Chroma ID
+   .method("Contains") //Lookup Method
+   .position([-999,-999,-999]) //OPTIONAL this is an example of all the stuff you can do, heck wiki has it all! (Components when?)
+   .push(); //OMGMGMGMGMGM vital pls 
+```
+
+### LightMapper
+LightMapper is a class that allows to place lights, so rainbow stuff is possible :D I made this for 1 singular map and decided to add it, yay.
+Example:
+```js
+new LightMapper()
+   .time(2) //Time of light event
+   .type(1) //Type of event 
+   .value(2) //I have no idea what this is, look in the BSMG wiki linked in the top of this wiki to find out lol
+   .floatValue(1) //HEH? Do the same for above ^ 
+   .push(); //VITAL
+```
+
 
 
 
