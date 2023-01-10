@@ -11,6 +11,9 @@ Don't. Unless you have no experience with TypeScript.
 2. Drag it and unzip in your maps folder.
 3. Open VSC and go to your maps folder via `File > Open Folder`
 4. Open script.js, this is your main editing script.
+5. Open index.js
+6. Change input to your non noodle difficulty
+7. Change Output to your noodle difficulty! IF YOU DONT YOU'LL GET BIG LARGE ERROR!!!!!!
 
 ## Basic Object Creation
 
