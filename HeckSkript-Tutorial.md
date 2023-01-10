@@ -148,7 +148,7 @@ RequireNoodle()
 ### SuggestChroma
 You can use this to add chroma as a sugestion 
 ```js
-SuggestChroma
+SuggestChroma()
 ```
 
 
