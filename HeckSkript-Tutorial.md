@@ -39,4 +39,66 @@ This is an example of how to create a wall using this script:
         .push(); //REQUIRED!!!
 ```
 
+### Bombs
+* NOTE --> Bombs class has customData like notes class!
+This is an example of how to make a bomb
+```js
+     new Bomb()
+        .time(5) //Time of the bomb
+        .lineIndex(3) //X Position.
+        .lineLayer(4) //Y Position.
+        .type(0) //This exists for a bomb for some reason?
+        .direction(2) //This exists for bombs for some reason???
+        .push(); //Pushes the bomb (REQUIRED)
+```
+
+## TrackAnimation/PathAnimation/PlayerAnimation
+
+### AnimateTrack
+AnimateTrack can be used to manipulate multiple objects on a track, here is how to use them
+```js
+new TrackAnimation()
+   .time(34) //Time the animation will start at?
+   .track("SickTrack!") //The track to be animated
+   .duration(3) //Duration of the animation 
+   .dissolve([1, 0], [0, 1]) //EXAMPLE dissolves animation
+   .rotation([69,0,0],[0,0,0,1]) //EXAMPLE rotation stuff I think
+   .push(); //IMPORTANT
+```
+* NOTE --> All animatetrack values can be found in the Heck Wiki (AT TOP OF THIS WIKI PAGE!)
+
+### PathAnimation (AssignPathAnimation)
+AssignPathAnimation does stuff, I don't know what it does.
+Example:
+```js
+new AssignPathAnimation()
+   .time(2) //Time animation will play
+   .track("CoolAnim") //Track to be animation
+   .duration(20) //Duration of trackAnimation
+   .dissolve([1, 0], [0, 1]) //EXAMPLE ANIMATION
+   .push(); //IMPORTANT
+```
+
+### AssignTrackParent 
+* You can assign track parents with this woohoo
+Example: 
+```js
+new AssignTrackParent()
+   .time(2) //Time of track assign
+   .childTrack(["YES", "NO"]) //Array of tracks `[]`
+   .parentTrack("MommyTrack") //Name of parent track
+   .push(); //VITAL!!!!
+```
+### PlayerTrack
+* You can assign the player to a track to make funny noodle effect
+Example:
+```js
+new PlayerTrack()
+   .time(2) //Time of track assign
+   .track("PlayerTrack1") //Track name 
+   .push(); //OMG THIS IS VITAL
+```
+
+
+
 
