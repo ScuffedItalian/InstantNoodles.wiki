@@ -1,1 +1,1 @@
-E
+Click the `Pages` button above to see all available pages!
