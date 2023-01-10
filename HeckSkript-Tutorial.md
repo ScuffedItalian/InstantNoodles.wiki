@@ -22,4 +22,21 @@ This is how you can create new notes, there will be comments to explain each lin
         .direction(2) //Direction of the note's arrow.
         .push(); //Pushes the note (REQUIRED)
 ```
+* CustomData works on notes, check [here](https://github.com/Aeroluna/Heck/wiki/Objects#all-objects) for all possible stuff (use . and the name for customdata, example: .track("TrackExample")
+
+### Walls
+* NOTE --> Walls class does not have customData like notes, other than color and track! (.color & .track)
+This is an example of how to create a wall using this script:
+```js
+     new Wall()
+        .time(56) //Time of the wall 
+        .lineIndex(2) //x position (determines width from player view)
+        .type(0) //Type, 1 crouch, 0 normal (i think)
+        .duration(36) //How long the wall lasts for (Determines how long it is pretty much)
+        .width(2) //Determines width of the wall!
+        .color([1,0,0]) //OPTIONAL -> changes the walls color, this value makes it red (SCALES 1-0 NOT 0-255)
+        .track("WALLLLEXAMPLLEEE") //OPTIONAL -> Assign track of the wall
+        .push(); //REQUIRED!!!
+```
+
 
