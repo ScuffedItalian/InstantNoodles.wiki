@@ -2,6 +2,9 @@
 heck skript is just another noodle tool developed by ScuffedItalian (ME!)
 ### Why should I use this?
 Don't. Unless you have no experience with TypeScript.
+## Useful links 
+* [BSMG Wiki](https://bsmg.wiki/mapping/map-format.html#obstacles-3)
+* [Heck Wiki](https://github.com/Aeroluna/Heck/wiki)
 
 ## How to install
 1. Download the zip from the releases section.
@@ -124,6 +127,48 @@ new LightMapper()
    .floatValue(1) //HEH? Do the same for above ^ 
    .push(); //VITAL
 ```
+
+## Functions
+
+### Filter Track
+```js
+FilterTrack(objectName, time1, time2, TrackName);
+```
+`objectName` is the name of the object, `notes`, `walls`. Bombs don't work yet but there are ways around this, contact ScuffedItalian for assistance!
+`time1` is the beginning of the time you want objects to be assigned to the track
+`time2` is the ending.
+`trackName` name of the track you want the objects between time1 and time2 to be put on.
+
+### RequireNoodle
+You can use this to add noodle as a requirment, all it does is make a new note that is invisible and has 0 value. 
+```js
+RequireNoodle()
+```
+
+### SuggestChroma
+You can use this to add chroma as a sugestion 
+```js
+SuggestChroma
+```
+
+
+
+# Utilities
+* NONE! IF you want to make your own, contact me!
+
+# Other
+
+## How to run
+type `node script.js` in VSC terminal via `Terminal > New Terminal`
+* Everything should work, if not dm me on discord!!!
+
+# MORE/CONTACT
+* To contact me, msg me on discord
+* Any bugs? Report them to me via DM
+* Any questions? Dm me on discord! 
+* Need help? idk lol keep reading this repo?
+
+
 
 
 
