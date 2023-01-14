@@ -26,7 +26,7 @@ new OBJ(Args)
 
 ### Walls
 ```js
-new Walls(Time, Duration, CustomData)
+new Wall(Time, Duration, CustomData)
 ```
 * `Time` time for the wall to be at
 * `Duration` duration of the wall
@@ -34,7 +34,25 @@ new Walls(Time, Duration, CustomData)
 
 Example: 
 ```js
-new Walls(0, 69 {
+new Wall(0, 69, {
    _color: [0,0,1,2]
+})
+```
+
+### Notes
+```js
+new Note(Time, Index, Layer, Type, Direction, Data)
+```
+* `Time` time for the wall to be at
+* `Index` lineIndex of the note
+* `Layer` lineLayer of the note
+* `type` note type
+* `direction` note cut direction
+* `data` customdata of the note
+
+Example: 
+```js
+new Note(0, 1, 1, 0, 8,  {
+   _fake: true
 })
 ```
