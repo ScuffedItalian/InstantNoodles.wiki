@@ -101,3 +101,32 @@ Example:
 new LightMapper(0, 1, 1, {
    _color: [0,1,1]
 })
+
+## Functions
+
+### Tracks
+
+```js
+NoteTrack(time1, time2, track)
+```
+* `time1` beginning note time
+* `time2` ending note time 
+* `track` track name
+Example:
+```js
+NoteTrack(1,69,"ExTrack")
+```
+This will give all notes between beats 1 and 69 the track "ExTrack"
+
+
+```js
+WallTrack(time1, time2, track)
+```
+* `time1` beginning wall time
+* `time2` ending wall time 
+* `track` track name
+Example:
+```js
+WallTrack(1,69,"ExTrack")
+```
+This will give all walls between beats 1 and 69 the track "ExTrack"
