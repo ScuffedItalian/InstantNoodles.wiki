@@ -200,10 +200,29 @@ new PathAnimation(5, {
 
 })
 ```
-### PlayerTrack
+### TrackParent
 ```js
 new TrackParent(0, ["Childtrack1", "Childtrack2"], "parentTrack")
 ```
 * Keep in mind, the children tracks is an array, so around the tracks in an array like this `[]`
+### PlayerTrack
+```js
+new PlayerOnTrack(0, "playerTrack")
+```
+### FogOnTrack
+```js
+new FogOnTrack(0, "TrackName")
+```
 
+### Geometry scene
+* This is more advanced!
+
+```js
+new GeometryScene("path.rmmodel", "MaterialTrackName", "Standard")
+```
+* KEEP IN MIND THIS USESE RMMODELS
+
+## ⚠️ IMPORTANT ⚠️ 
+* Tracks can only be assigned to objects that have been placed in the map editor
+* If you'd like to ask for help as me on discord `ScuffedItalian#5158`
 
