@@ -178,7 +178,7 @@ new TrackAnimation(5, {
     _duration: 10
     _dissolve: [[1, 0], [0,1]]
 })
-
+```
 ### ModularTrack Class
 * This class allows you to do any of the AnimateTracks like this:
 ```js
@@ -188,3 +188,22 @@ new ModularAnimateClass(5, "AnimateTrack", {
     _dissolve: [[1, 0], [0,1]]
 })
 ```
+The example above makes a AnimateTrack animation type
+
+### PathAnimation
+* This class allows you to do AssignPathAnimation animation type
+```js
+new PathAnimation(5, {
+    _track: "TrackName"
+    _duration: 50
+    _dissolve: [[0, 0],[1,1]]
+
+})
+```
+### PlayerTrack
+```js
+new TrackParent(0, ["Childtrack1", "Childtrack2"], "parentTrack")
+```
+* Keep in mind, the children tracks is an array, so around the tracks in an array like this `[]`
+
+
