@@ -131,3 +131,17 @@ Example:
 WallTrack(1,69,"ExTrack")
 ```
 This will give all walls between beats 1 and 69 the track "ExTrack"
+
+### Circle Notes
+* This function will spawn notes in a circle
+```js
+NoteCircles(Radius, Amount, zPos, time)
+```
+Example:
+```js
+NoteCircles(4, 20, 20, 5)
+```
+* `Radius` Circle radius math stuff 
+* `Amount` Amount of notes
+* `zPos` Z position of the circle
+* `Time` Time of the notes in a circle to appear
