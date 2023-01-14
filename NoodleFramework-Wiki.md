@@ -167,3 +167,24 @@ WallCircles(4, 20, 20, 5)
 4. Go down to the export statement
 5. Add the name of the function into it.
 6. voila! 
+
+## AnimateTracks/AssignParentTrack/ModularTrack/Etc
+
+### AnimateTrack Class
+* Use `TrackAnimation` to animate a track like this:
+```js
+new TrackAnimation(5, {
+    _track: "TrackExamp"
+    _duration: 10
+    _dissolve: [[1, 0], [0,1]]
+})
+
+### ModularTrack Class
+* This class allows you to do any of the AnimateTracks like this:
+```js
+new ModularAnimateClass(5, "AnimateTrack", {
+    _track: "TestTrack"
+    _duration: 5
+    _dissolve: [[1, 0], [0,1]]
+})
+```
