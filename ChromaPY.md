@@ -56,10 +56,17 @@ _walls.append({
 
 
 ### Environment enhancements 
-Here is an example of how to change an environment properties
-
-
-
+Here is an example of how to change an environment properties:
+```py
+_environment.append({
+    "_id": "Environment",
+    "_lookupMethod": "Contains",
+    "_position": [-999,-999,-999]
+})
+```
+* `_id`: the id of the environment object to edit/enhance
+* `_lookupMethod`: Lookup method (REGEX, CONTAINS, EXACT)
+* `_position`: This is optional, this changes the environment object to -999 on all x,y,z positions.
 
 * CERTAIN IDS CAN BE FOUND [HERE](https://github.com/ScuffedItalian/InstantNoodles/blob/main/chromaIDS.md)
 
