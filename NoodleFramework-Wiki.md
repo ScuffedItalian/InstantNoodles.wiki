@@ -101,7 +101,7 @@ Example:
 new LightMapper(0, 1, 1, {
    _color: [0,1,1]
 })
-
+```
 ## Functions
 
 ### NoteTracks
