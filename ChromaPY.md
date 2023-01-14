@@ -10,3 +10,45 @@ ChroamPY is a python-designed template for chroma use (and some noodle use)
 * Visual Studio Code
 * Cool Gaming Chair
 * Chromapper
+
+
+## Installation
+1. To install go and download the py file from [here](https://github.com/ScuffedItalian/InstantNoodles/releases)
+2. Drag the downloaded PY file into your maps folder
+3. Open it in VSC and go to the steps below.
+
+ 
+## File Setup
+```py
+Input = "EasyStandard.dat" #Put your diff files here
+Output = "ExpertPlusStandard.dat" #Put your diff files here
+```
+1. Go to the lines that look like above in the py file
+2. Change `Input` value to your vanilla difficulty
+3. Change 'Output' value to your noodle difficulty
+4. Enjoy!
+
+## ⚠️ Warning ⚠️ 
+*  When running this script and open the difficulty in chromapper, the edits may not show up on the first time of entering that difficulty. 
+
+## Chroma Mapping
+This script is mainly for chroma features but can also act as a noodle template. 
+
+### LightEvents
+This is an example of how you can create a new Lightevent!
+
+```py
+_walls.append({
+     _time: 10,
+     _type: 1,
+     _value: 1,
+     _floatValue: 1.000
+     _customData: {
+        _color: [0,1,0,2]
+     }
+
+})
+
+
+
+
