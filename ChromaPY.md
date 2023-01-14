@@ -46,8 +46,12 @@ _walls.append({
      _customData: {
         _color: [0,1,0,2]
      }
-
 })
+* `_time`: time of the event [int]
+* `_type`: type of light event [int]
+* `_value`: controls how the light works (1 = on) [int]
+* `_floatValue`: unknown [float]
+* `_customData`: custom data field, colors and stuff! [array]
 
 
 
