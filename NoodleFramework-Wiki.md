@@ -145,3 +145,17 @@ NoteCircles(4, 20, 20, 5)
 * `Amount` Amount of notes
 * `zPos` Z position of the circle
 * `Time` Time of the notes in a circle to appear
+
+### Circle Walls
+* This function will spawn walls in a circle
+```js
+WallCircles(Radius, Amount, zPos, time)
+```
+Example:
+```js
+WallCircles(4, 20, 20, 5)
+```
+* `Radius` Circle radius math stuff 
+* `Amount` Amount of walls
+* `zPos` Z position of the circle
+* `Time` Time of the walls in a circle to appear
