@@ -47,11 +47,21 @@ _walls.append({
         _color: [0,1,0,2]
      }
 })
+```
 * `_time`: time of the event [int]
 * `_type`: type of light event [int]
 * `_value`: controls how the light works (1 = on) [int]
 * `_floatValue`: unknown [float]
 * `_customData`: custom data field, colors and stuff! [array]
+
+
+### Environment enhancements 
+Here is an example of how to change an environment properties
+
+
+
+
+* CERTAIN IDS CAN BE FOUND [HERE](https://github.com/ScuffedItalian/InstantNoodles/blob/main/chromaIDS.md)
 
 
 
