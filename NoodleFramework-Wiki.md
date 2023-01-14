@@ -56,3 +56,19 @@ new Note(0, 1, 1, 0, 8,  {
    _fake: true
 })
 ```
+
+### Bomb
+```js
+new Bomb(Time, Index, Layer, Data)
+```
+* `Time` time for the wall to be at
+* `Index` lineIndex of the note
+* `Layer` lineLayer of the note
+* `data` customdata of the note
+
+Example: 
+```js
+new Bomb(0, 1, 1, {
+   _fake: true
+})
+```
