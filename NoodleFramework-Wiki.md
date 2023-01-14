@@ -159,3 +159,11 @@ WallCircles(4, 20, 20, 5)
 * `Amount` Amount of walls
 * `zPos` Z position of the circle
 * `Time` Time of the walls in a circle to appear
+
+### Custom Functions
+1. Go to funcs.js
+2. Copy and paste the Example custom function
+3. modify it to your liking 
+4. Go down to the export statement
+5. Add the name of the function into it.
+6. voila! 
