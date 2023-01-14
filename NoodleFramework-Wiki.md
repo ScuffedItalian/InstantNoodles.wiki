@@ -79,7 +79,7 @@ new Bomb(0, 1, 1, {
 ### Environment enhancements 
 * Environment enhancements does not have a separate class for now! 
 ```js
-_environment({
+_environment.push({
    "_id": "Environment",
    "_lookupMethod": "Contains",
    "_position": [-999,-999,-999]
