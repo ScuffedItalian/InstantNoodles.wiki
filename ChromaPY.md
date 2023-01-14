@@ -70,6 +70,30 @@ _environment.append({
 
 * CERTAIN IDS CAN BE FOUND [HERE](https://github.com/ScuffedItalian/InstantNoodles/blob/main/chromaIDS.md)
 
+## Noodle Mapping
+* ⚠️ THIS SECTION WAS DONE LAZELY AS THIS SCRIPT IS NOT FOR NOODLE REALLY!
+* Code blocks wont be explained as much!
+
+### Tracks
+
+* Here is an example of how to assign tracks to notes:
+```py 
+TrackNote(0, 69, "ExTrack")
+```
+* `0`: Start Time
+* `69`: End Time
+* `ExTrack`: Track
+
+
+* Here is an example of how to assign tracks to walls:
+```py
+TrackWall(0, 69, "ExTrack2")
+```
+* It's the same format as notes.
+
+* NOTICE: The syntax is simular to Storm's template. Difference being `push` is `append`
+
+
 
 
 
