@@ -72,3 +72,32 @@ new Bomb(0, 1, 1, {
    _fake: true
 })
 ```
+## Chroma
+
+* This framework has Chroma features! 
+
+### Environment enhancements 
+* Environment enhancements does not have a separate class for now! 
+```js
+_environment({
+   "_id": "Environment",
+   "_lookupMethod": "Contains",
+   "_position": [-999,-999,-999]
+
+})
+```
+
+### LightMapper
+* Cool lights, yay!
+```js
+new LightMapper(Time, Type, Value, Data)
+```
+* `Time` time of the event
+* `Type` type of event
+* `Value` value of the event
+* `Data` customData for light events
+Example:
+```js
+new LightMapper(0, 1, 1, {
+   _color: [0,1,1]
+})
