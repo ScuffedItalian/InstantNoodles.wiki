@@ -104,7 +104,7 @@ new LightMapper(0, 1, 1, {
 
 ## Functions
 
-### Tracks
+### NoteTracks
 
 ```js
 NoteTrack(time1, time2, track)
@@ -118,6 +118,7 @@ NoteTrack(1,69,"ExTrack")
 ```
 This will give all notes between beats 1 and 69 the track "ExTrack"
 
+### WallTrack
 
 ```js
 WallTrack(time1, time2, track)
