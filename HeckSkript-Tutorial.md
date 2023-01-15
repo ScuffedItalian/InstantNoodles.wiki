@@ -1,3 +1,4 @@
+# Don't use this, NFW replaced this. This is redundant and broken af.
 # What is `HeckSkript`?
 heck skript is just another noodle tool developed by ScuffedItalian (ME!)
 ### Why should I use this?
