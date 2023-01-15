@@ -14,5 +14,5 @@ Currently is covers:
 
 # Who do I contact for support?
 If you're in-need of assistance with something then feel free to contact
-`ScuffedItalian#1243`
+`ScuffedItalian#5158`
 Or join the noodle discord [server](https://discord.gg/bNpwxqvN)! (Prefered)
