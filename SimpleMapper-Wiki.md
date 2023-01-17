@@ -76,3 +76,20 @@ I'll try to explain in much detail again again
 * `0` Beginning beat all notes that will get the track
 * `50` End beat that all notes will get the track
 * `0` Type of note to give the track to
+
+### BloqLaneTrack
+```js
+BloqLaneTrack("Lane0TrackHere","Lane1TrackHere","Lane2TrackHere","Lane3TrackHere", 0, 50)
+```
+I'll try to explain in much detail again again again
+* `Lane0TrackHere` This is the name of the track all notes in lineIndex 0 will get
+* `Lane1TrackHere` This is the name of the track all notes in lineIndex 1 will get
+* `Lane2TrackHere` This is the name of the track all notes in lineIndex 2 will get
+* `Lane3TrackHere` This is the name of the track all notes in lineIndex 3 will get
+* `0` Beginning beat all notes that will get the track
+* `50` End beat that all notes will get the track
+
+## Extra Information
+
+If you need support, contact me here --> ScuffedItalian#5158
+
