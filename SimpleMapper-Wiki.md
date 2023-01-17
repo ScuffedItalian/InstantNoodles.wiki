@@ -44,3 +44,35 @@ new NewWall(0, 0, 5, 0, 10, { _color: [1,1,1] })
 * `_color` customData of wall
 
 ## Tracks
+
+You can use tracks to do cool stuff with objects!
+
+### Note Tracks
+Example of how to give notes tracks
+```js
+BloqTrack("TrackNameHere", 0, 50)
+```
+I'll try to explain in much detail
+* `TrackNameHere` This is the name of the track all notes between beat 0 and 50
+* `0` Beginning beat all notes that will get the track
+* `50` End beat that all notes will get the track
+
+### Wall Track
+Example of how to give walls a track
+```js
+WallTrack("TrackNameHere", 0, 50)
+```
+I'll try to explain in much detail as well
+* `TrackNameHere` This is the name of the track all walls between beat 0 and 50
+* `0` Beginning beat all walls that will get the track
+* `50` End beat that all walls will get the track
+
+### Note Type Track
+```js
+BloqTypeTrack("TrackNameHere", 0, 50, 0)
+```
+I'll try to explain in much detail again again
+* `TrackNameHere` This is the name of the track all notes between beat 0 and 50
+* `0` Beginning beat all notes that will get the track
+* `50` End beat that all notes will get the track
+* `0` Type of note to give the track to
