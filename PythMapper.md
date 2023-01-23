@@ -13,10 +13,12 @@ Snippets are like shortcuts, if you type a certain sentence, letter, character, 
 2. `Make a new note` -> Creates a new note statement
 3. `Make a new event` -> Creates a new event statement
 ## Setup
-Install from here
+Install from [here](https://github.com/ScuffedItalian/InstantNoodles/releases/tag/RepoV3)
 
 Here is how to setup:
 
+
+https://user-images.githubusercontent.com/110801525/213983591-8066389a-1604-4ca4-b3de-c1960ea0acea.mp4
 
 
 ## How to use Snippets
