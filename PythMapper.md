@@ -58,5 +58,75 @@ walls.append({
 ```
 Change the values to whatever you'd like
 
+## New Event Creation
+* An event is a basic lighting events
+
+1. Type `Make a new even`
+2. Press Tab
+3. You should see something like this appear:
+```python
+events.append({
+    '_time': 0,
+    '_type': 0,
+    '_value': 0,
+    '_floatValue': 1.00,
+    '_customData': {
+         
+    }
+})
+```
+You may change any value to your liking!
+
+# Vanilla Object Creation
+If you don't feel like using the snippets, then you can create new objects in a more manual way
+
+## Notes
+* this is the base append statement, change any statement! 
+```python
+notes.append({
+    '_time': 0,
+    '_lineIndex': 0,
+    '_lineLayer': 0,
+    '_type': 0,
+    '_cutDirection': 0,
+    '_customData': {
+        '_animation': {
+
+        }
+    }
+})
+```
+
+## Walls
+* this is the base append statement, change any statement! 
+```python
+walls.append({
+    '_time': 10,
+    '_lineIndex': 1,
+    '_type': 0,
+    '_duration': 10,
+    '_width': 1,
+    '_customData': {
+        '_animation': {
+
+        }
+    }
+})
+```
+
+## Events
+* this is the base append statement, change any statement! 
+```python
+events.append({
+    '_time': 0,
+    '_type': 0,
+    '_value': 0,
+    '_floatValue': 1.00,
+    '_customData': {
+         
+    }
+})
+```
+
 
 
