@@ -165,6 +165,19 @@ environment.append(
 ```python
 ModelToGeometry(FILENAMEHERE, TRACKNAME)
 ```
-## Model To Notes
-* Why would you use this? 
-
+# Utils
+## Requirements
+### Add a requirement
+`initRequirment(Chroma)`, `initRequirment(Cinema)` or `initRequirment(Noodle Extensions)`
+### Remove a requirement
+* This Removes ALL requirements.  
+`deinitRequirment(Chroma)`
+## Suggestions
+### Add a suggestion
+`initSuggestion(Chroma`, `initSuggestion(Cinema)`
+### Remove Suggestion
+* REMOVES ALL SUGGESTIONS 
+`deinitSuggestion(Chroma)`
+# Useful links
+[Noodle Extensions Discord Server](https://discord.gg/ZEYByU5GJU)
+[Heck Wiki](https://github.com/Aeroluna/Heck/wiki)
