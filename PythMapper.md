@@ -186,8 +186,8 @@ ModelToGeometry(FILENAMEHERE, TRACKNAME)
 * REMOVES ALL SUGGESTIONS 
 `deinitSuggestion(Chroma)`
 # Useful links
-[Noodle Extensions Discord Server](https://discord.gg/ZEYByU5GJU)
-[Heck Wiki](https://github.com/Aeroluna/Heck/wiki)
+* [Noodle Extensions Discord Server](https://discord.gg/ZEYByU5GJU)
+* [Heck Wiki](https://github.com/Aeroluna/Heck/wiki)
 
 # Planned Updated
 1. Settings JSON file
