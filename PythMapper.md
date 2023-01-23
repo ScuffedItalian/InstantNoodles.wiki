@@ -158,4 +158,13 @@ environment.append(
 ```
 * NOTICE -> `_track` and `_position` are examples, they're not required
 
+# Model
+* KEEP IN MIND THEY ALL FOLLOW THE SAME FORMAT WHEN CALLING 
+## Model To Geometry
+* You can use ReMapper models with this.
+```python
+ModelToGeometry(FILENAMEHERE, TRACKNAME)
+```
+## Model To Notes
+* Why would you use this? 
 
