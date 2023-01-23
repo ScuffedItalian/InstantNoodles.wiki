@@ -127,6 +127,35 @@ events.append({
     }
 })
 ```
-
+# Environment Enhancements
+## Snippet
+An environment enhancement is basically changing the environment properties:
+1. Type `add new`
+2 Intelisense should show `Add new environment enhancement`
+3. Click tab
+4. You should see this:
+```python
+environment.append(
+    {
+        '_id': 'Environment',
+        '_lookupMethod': 'Contains',
+        '_track': 'Example',
+        '_position': [-999,0,0]
+    }
+)
+``` 
+* NOTICE -> `_track` and `_position` are examples, they're not required
+## Manual
+```python
+environment.append(
+    {
+        '_id': 'Environment',
+        '_lookupMethod': 'Contains',
+        '_track': 'Example',
+        '_position': [-999,0,0]
+    }
+)
+```
+* NOTICE -> `_track` and `_position` are examples, they're not required
 
 
