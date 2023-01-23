@@ -12,6 +12,13 @@ Snippets are like shortcuts, if you type a certain sentence, letter, character, 
 1. `Make a new wall` -> Creates a new wall statement
 2. `Make a new note` -> Creates a new note statement
 3. `Make a new event` -> Creates a new event statement
+## Setup
+Install from here
+
+Here is how to setup:
+
+
+
 ## How to use Snippets
 
 https://user-images.githubusercontent.com/110801525/213958693-77d29255-d6bf-47d0-8f68-448aa826d2c3.mp4
