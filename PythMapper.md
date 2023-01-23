@@ -188,3 +188,9 @@ ModelToGeometry(FILENAMEHERE, TRACKNAME)
 # Useful links
 [Noodle Extensions Discord Server](https://discord.gg/ZEYByU5GJU)
 [Heck Wiki](https://github.com/Aeroluna/Heck/wiki)
+
+# Planned Updated
+1. Settings JSON file
+2. File Compressor
+3. More QOL features
+4. Animation Presets
