@@ -16,3 +16,47 @@ Snippets are like shortcuts, if you type a certain sentence, letter, character, 
 
 https://user-images.githubusercontent.com/110801525/213958693-77d29255-d6bf-47d0-8f68-448aa826d2c3.mp4
 
+# Creating new objects (Notes, Walls, Events)
+## New Note Creation
+1. Type `Make a new note` 
+2. Press tab -> it should look like this 
+![image](https://user-images.githubusercontent.com/110801525/213958967-86d41c9b-7418-4f5e-a7f0-6edc1ac05d6d.png)
+3. After you press tab you should see this:
+```python
+notes.append({
+    '_time': 0,
+    '_lineIndex': 0, #x position of note
+    '_lineLayer': 0,
+    '_type': 0,
+    '_cutDirection': 0,
+    '_customData': {
+        '_animation': {
+
+        }
+    }
+})
+```
+You may change the values according to what you'd like.
+
+## New Wall Creation
+1. Type `Make a new wall`
+2. Press Tab
+3. It should look like the following:
+```python
+walls.append({
+    '_time': 10,
+    '_lineIndex': 1,
+    '_type': 0,
+    '_duration': 10,
+    '_width': 1,
+    '_customData': {
+        '_animation': {
+
+        }
+    }
+})
+```
+Change the values to whatever you'd like
+
+
+
